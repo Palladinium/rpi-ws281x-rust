@@ -12,7 +12,7 @@ serde = "1.0"
 serde_derive = "1.0"
 
 [build-dependencies]
-bindgen = { version = "0.69", default-features = false }
+bindgen = { version = "0.70", default-features = false }
 cc = "1.0"
 
 [profile.release]
